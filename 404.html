@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es-CL">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>EpiSalud Chile</title>
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  
+    <link rel="manifest" href="/EpiSalud-Chile-App/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/EpiSalud-Chile-App/icons/apple-180.png" />
+    <meta name="theme-color" content="#142D4E" />
+    <script src="/EpiSalud-Chile-App/pwa-register.js" defer></script>
+    <style>
+      html { color-scheme: light dark; }
+      .pwa-launch { position: fixed; inset: 0; align-items: center; justify-content: center; flex-direction: column; gap: 1rem;
+        background: #142D4E; color: #fff; font: 1.1rem system-ui; display: none; }
+      #root:empty + .pwa-launch { display: flex; }
+      .pwa-update { position: fixed; z-index: 10000; inset-inline: max(12px, env(safe-area-inset-left), env(safe-area-inset-right));
+        top: max(12px, env(safe-area-inset-top)); margin-inline: auto; max-width: 34rem; padding: .9rem 1rem;
+        border-radius: 12px; border: 1px solid #87a9ce; background: #142D4E; color: white; box-shadow: 0 4px 16px #0005;
+        font: 1rem/1.45 system-ui; }
+      .pwa-update button { margin-top: .35rem; min-height: 44px; padding: .3rem .65rem; background: #fff; color: #142D4E;
+        border: 0; border-radius: 8px; font: inherit; cursor: pointer; }
+      @media (prefers-color-scheme: dark) { .pwa-launch { background: #17273D; } }
+    </style>
+  </head>
+
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript> Activa JavaScript para usar EpiSalud Chile. </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+    <div class="pwa-launch" role="status"><img src="/EpiSalud-Chile-App/icons/icon-192.png" width="72" height="72" alt="" />Abriendo EpiSalud Chile</div>
+  <script src="/EpiSalud-Chile-App/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/EpiSalud-Chile-App/_expo/static/js/web/__common-a81cae95e3109f5b791e51ac1df33825.js" defer></script><script src="/EpiSalud-Chile-App/_expo/static/js/web/entry-42d3e8e3efed541547acb85eb63409ee.js" defer></script>
+</body>
+</html>

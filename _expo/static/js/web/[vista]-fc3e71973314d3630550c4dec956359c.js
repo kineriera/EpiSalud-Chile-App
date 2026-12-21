@@ -1,0 +1,3 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return c}});var t=r(d[0]),n=r(d[1]),o=r(d[2]),s=r(d[3]);function c(){const{vista:c}=(0,t.useLocalSearchParams)();return'favoritos'!==c&&'historial'!==c?(0,s.jsx)(o.Page,{children:(0,s.jsx)(o.EmptyState,{title:"Colecci\xf3n no encontrada"})}):(0,s.jsxs)(s.Fragment,{children:[(0,s.jsx)(t.Stack.Screen,{options:{title:'favoritos'===c?'Favoritos':'Historial'}}),(0,s.jsx)(n.LibraryScreen,{vista:c},c)]})}},776,[789,792,799,6]);
+//# sourceMappingURL=/EpiSalud-Chile-App/_expo/static/js/web/[vista]-fc3e71973314d3630550c4dec956359c.js.map
+//# debugId=7cc28fa2-d1dc-4ec5-960d-d2473cbb57ba

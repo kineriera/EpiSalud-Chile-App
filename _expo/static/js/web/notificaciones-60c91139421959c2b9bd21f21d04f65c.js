@@ -1,0 +1,3 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return u}});var t=r(d[0]),n=r(d[1]);function u(){return(0,n.jsx)(t.AlertsScreen,{notifications:!0})}},782,[791,6]);
+//# sourceMappingURL=/EpiSalud-Chile-App/_expo/static/js/web/notificaciones-60c91139421959c2b9bd21f21d04f65c.js.map
+//# debugId=706eade9-0907-4526-ba46-f7b63ce512c1

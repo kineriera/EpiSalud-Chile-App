@@ -1,0 +1,3 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return s}});var t=r(d[0]),n=r(d[1]),c=r(d[2]);function s(){const{id:s}=(0,t.useLocalSearchParams)();return(0,c.jsxs)(c.Fragment,{children:[(0,c.jsx)(t.Stack.Screen,{options:{title:'Ficha institucional'}}),(0,c.jsx)(n.SiteDetails,{id:s})]})}},786,[789,830,6]);
+//# sourceMappingURL=/EpiSalud-Chile-App/_expo/static/js/web/[id]-f8c0364d3b09162f81b7db2ad27e2640.js.map
+//# debugId=45815c7f-7a21-4b6e-ac48-8d2e2efabf13

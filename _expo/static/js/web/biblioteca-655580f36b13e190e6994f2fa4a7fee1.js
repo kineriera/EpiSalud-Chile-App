@@ -1,0 +1,3 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return u}});var t=r(d[0]),n=r(d[1]),c=r(d[2]);function u(){const{vista:u,q:o}=(0,t.useLocalSearchParams)();return(0,c.jsx)(n.LibraryScreen,{vista:u,initial:o,tab:!0},(u??'biblioteca')+':'+(o??''))}},768,[789,792,6]);
+//# sourceMappingURL=/EpiSalud-Chile-App/_expo/static/js/web/biblioteca-655580f36b13e190e6994f2fa4a7fee1.js.map
+//# debugId=413259e8-b72a-4397-b130-fa870b50b8fc
